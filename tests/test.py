@@ -1,4 +1,4 @@
-from data_ingestion import my_data_ingestion
+from data_ingestion import data_ingestion
 # Testing module functions  
 field_df = query_data(create_db_engine(db_path), sql_query)   
 weather_df = read_from_web_CSV(weather_data_URL)
